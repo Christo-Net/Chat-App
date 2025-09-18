@@ -1,0 +1,70 @@
+{
+  "hero": {
+    "title": "Binden Sie Ihre Kunden mit ein",
+    "titleGradient": "Echtzeit-Chat",
+    "byck": ["Sei.", "Der.", "Hüter Ihres.", "Kunden"],
+    "button": "Kostenlos starten",
+    "imageAlt": "Geschäftliche Chat-Anwendungsoberfläche"
+  },
+
+  
+  "features": {
+    "title": "Enthält moderne Funktionen für ein besseres Benutzererlebnis",
+    "encryption": {
+      "title": "Ende-zu-Ende-Verschlüsselung",
+      "description": "Die Privatsphäre der Kunden ist sehr wichtig, daher bleiben alle Geschäftstransaktionen, die auf der Plattform getätigt werden, zwischen den Parteien, d.h. dem Eigentümer und dem Kunden."
+    },
+    "video": {
+      "title": "Erweiterter Video-Chat",
+      "description": "Diese Funktion hilft Ihnen, Geschäfte mit Ihren Kunden von Angesicht zu Angesicht zu besprechen, ohne physisch anwesend zu sein."
+    },
+    "ai": {
+      "title": "Schnelle Antworten von KI",
+      "description": "Die meisten Geschäftsinhaber, die eine beträchtliche Anzahl von Kunden betreuen und nicht genug Zeit haben, können ihren Kunden mit einem Klick einfach und schnell Antworten senden."
+    },
+    "chatArea": {
+      "title": "Verwenden Sie BYCK als Ihre einzige Chat-Support-Lösung",
+      "description": "Für Kunden, die nach einer Möglichkeit suchen, problemlos Geschäftsinhaber zu kontaktieren, und für Geschäftsinhaber, die nach einer Möglichkeit suchen, problemlos ihre Kunden zu kontaktieren, müssen Sie nur den BYCK-Benutzernamen Ihres Kunden kennen und es ist erledigt.",
+      "button": "Mehr erkunden",
+      "imageAlt": "Chat-Bereich-Oberfläche"
+    },
+    "videoCall": {
+      "title": "Erfahren Sie mehr über Ihre Kunden mit Videoanrufen",
+      "description": "Bleiben Sie Ihren Kunden näher als je zuvor. Mit nahtlosen Videoanrufen können Sie Vertrauen aufbauen, Fragen in Echtzeit beantworten und verstehen, was den Menschen, die Ihr Unternehmen unterstützen, wirklich wichtig ist. Egal, ob Sie personalisierte Beratungen anbieten, Feedback sammeln oder einfach nur nach dem Rechten sehen - die persönliche Interaktion hilft Ihnen, dauerhafte Beziehungen aufzubauen, die Loyalität und Wachstum fördern.",
+      "button": "Mehr erkunden"
+    }
+  },
+  
+  "footer": {
+    "getInTouch": "Kontakt aufnehmen",
+    "language": "Sprache",
+    "rightsReserved": "Alle Rechte vorbehalten"
+  },
+  "feature": {
+    "title": "Funktionen",
+    "ai": {
+      "title": "KI-Schnellantwort"
+    },
+    "notifications": "Benachrichtigungen",
+    "video": {
+      "title": "Video-Chat"
+    },
+    "status": "Statusprüfung"
+  },
+  "testimonials": {
+    "title": "Erfahrungsberichte",
+    "customers": "Kunden",
+    "businessOwners": "Geschäftsinhaber"
+   
+  },
+  "newsletter": {
+    "title": "Abonnieren Sie unseren Newsletter",
+    "placeholder": "Ihre E-Mail"
+  },
+   "testimonial": {
+    "title": "Was Unsere Kunden Sagen",
+    "subtitle": "Entdecken Sie, warum Unternehmen aller Größen BYCK für ihre Kundenkommunikationsbedürfnisse wählen"
+  }
+
+
+}

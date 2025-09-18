@@ -1,0 +1,70 @@
+
+{
+    "hero": {
+    "title": "Engage your customers with",
+    "titleGradient": "Real-Time Chat",
+    "byck": ["Be.", "Your.", "Customer's.", "Keeper"],
+    "button": "Get Started Free",
+    "imageAlt": "Business chat application interface"
+  },
+  
+  "features": {
+    "title": "Contains Modern Features For Better User Experience",
+    "encryption": {
+      "title": "End-End-Encryption",
+      "description": "Customers privacy is very important so any business transactions made in the platform stays between the parties i.e The Owner and the customer"
+    },
+    "video": {
+      "title": "Enhanced Video Chatting",
+      "description": "This feature helps you to talk business with your customers face-to-face without being physically present"
+    },
+    "ai": {
+      "title": "Quick Replies From A.I",
+      "description": "Most business owners who handles substancial number of customers and doesn't have enough time to spare can easily/quickly send replies to their customers in one click"
+    },
+    "chatArea": {
+      "title": "Use BYCK as your one chat support solution",
+      "description": "For customers looking for a way to easily contact business owners and for business owners looking for a way to easily contact their customers, All you have to do is to know your customer's BYCK Username and it is done.",
+      "button": "Explore more",
+      "imageAlt": "Chat Area Interface"
+    },
+    "videoCall": {
+      "title": "Get To Know More About Your Customers With Video Call",
+      "description": "Stay closer to your customers than ever before. With seamless video calling, you can build trust, answer questions in real time, and understand what truly matters to the people who support your business. Whether you're offering personalized consultations, gathering feedback, or simply checking in, face-to-face interaction helps you create lasting relationships that drive loyalty and growth.",
+      "button": "Explore more"
+    }
+  },
+
+  "footer": {
+    "getInTouch": "Get in touch",
+    "language": "Language",
+    "rightsReserved": "All rights reserved"
+  },
+  "feature": {
+    "title": "Features",
+    "ai": {
+      "title": "A.I quick reply"
+    },
+    "notifications": "Notifications",
+    "video": {
+      "title": "Video Chatting"
+    },
+    "status": "Status check"
+  },
+  "testimonials": {
+    "title": "Testimonials",
+    "customers": "Customers",
+    "businessOwners": "Business Owners"
+  },
+  "newsletter": {
+    "title": "Subscribe to our newsletter",
+    "placeholder": "Your email"
+  },
+    "testimonial": {
+    "title": "What Our Customers Say",
+    "subtitle": "Discover why businesses of all sizes choose BYCK for their customer communication needs"
+  }
+
+
+  
+}

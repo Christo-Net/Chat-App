@@ -1,0 +1,69 @@
+{
+  "hero": {
+    "title": "Impliquez vos clients avec",
+    "titleGradient": "Chat en Temps Réel",
+    "byck": ["Soyez.", "Le.", "Garde de votre.", "Client"],
+    "button": "Commencer Gratuitement",
+    "imageAlt": "Interface d'application de chat d'entreprise"
+  },
+
+  
+  "features": {
+    "title": "Contient des fonctionnalités modernes pour une meilleure expérience utilisateur",
+    "encryption": {
+      "title": "Chiffrement de bout en bout",
+      "description": "La confidentialité des clients est très importante, donc toutes les transactions commerciales effectuées sur la plateforme restent entre les parties, c'est-à-dire le propriétaire et le client."
+    },
+    "video": {
+      "title": "Chat vidéo amélioré",
+      "description": "Cette fonctionnalité vous aide à parler affaires avec vos clients face à face sans être physiquement présent."
+    },
+    "ai": {
+      "title": "Réponses rapides de l'IA",
+      "description": "La plupart des propriétaires d'entreprise qui gèrent un nombre substantiel de clients et n'ont pas assez de temps peuvent facilement et rapidement envoyer des réponses à leurs clients en un clic."
+    },
+    "chatArea": {
+      "title": "Utilisez BYCK comme votre solution de support chat unique",
+      "description": "Pour les clients cherchant un moyen de contacter facilement les propriétaires d'entreprise et pour les propriétaires d'entreprise cherchant un moyen de contacter facilement leurs clients, tout ce que vous avez à faire est de connaître le nom d'utilisateur BYCK de votre client et c'est fait.",
+      "button": "Explorer plus",
+      "imageAlt": "Interface de la zone de chat"
+    },
+    "videoCall": {
+      "title": "Apprenez à mieux connaître vos clients avec les appels vidéo",
+      "description": "Restez plus proche que jamais de vos clients. Avec des appels vidéo sans interruption, vous pouvez établir la confiance, répondre aux questions en temps réel et comprendre ce qui compte vraiment pour les personnes qui soutiennent votre entreprise. Que vous proposiez des consultations personnalisées, recueilliez des commentaires ou simplement vérifiiez, l'interaction face à face vous aide à créer des relations durables qui favorisent la fidélité et la croissance.",
+      "button": "Explorer plus"
+    }
+  },
+  
+  "footer": {
+    "getInTouch": "Entrer en contact",
+    "language": "Langue",
+    "rightsReserved": "Tous droits réservés"
+  },
+  "feature": {
+    "title": "Caractéristiques",
+    "ai": {
+      "title": "Réponse rapide IA"
+    },
+    "notifications": "Notifications",
+    "video": {
+      "title": "Chat vidéo"
+    },
+    "status": "Vérification du statut"
+  },
+  "testimonials": {
+    "title": "Témoignages",
+    "customers": "Clients",
+    "businessOwners": "Propriétaires d'entreprise"
+   
+  },
+  "newsletter": {
+    "title": "Abonnez-vous à notre newsletter",
+    "placeholder": "Votre email"
+  },
+  "testimonial": {
+    "title": "Ce Que Disent Nos Clients",
+    "subtitle": "Découvrez pourquoi les entreprises de toutes tailles choisissent BYCK pour leurs besoins de communication client"
+  }
+
+}
