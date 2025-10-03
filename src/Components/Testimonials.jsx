@@ -130,7 +130,7 @@ const Testimonials = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100 py-32 px-4 sm:px-6 lg:px-8">
+    <div id='Testimonials' className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100 py-32 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <motion.div 
@@ -183,7 +183,7 @@ const Testimonials = () => {
               >
                 <div className="h-full flex flex-col justify-between">
                   {/* Quote icon */}
-                  <div className="text-5xl text-blue-500 opacity-20 mb-4">"</div>
+                  <div className="text-8xl text-blue-500 opacity-80 mb-4">"</div>
                   
                   {/* Testimonial content */}
                   <p className="text-lg md:text-xl text-gray-700 mb-6 flex-1">

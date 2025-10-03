@@ -1,6 +1,7 @@
 import React from 'react';
 import { useAppTranslation } from '../hooks/useTranslation';
 import Logo from '../assets/logo.png'
+import ScrollToTopButton from './ScrollBtn';
 
 
 const Footer = () => {
@@ -12,7 +13,7 @@ const Footer = () => {
   };
 
   return (
-    <footer className="bg-gray-900 text-gray-300 py-12 px-12">
+    <footer id='Footer' className="bg-gray-900 text-gray-300 py-12 px-12">
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Brand Section */}
@@ -32,12 +33,12 @@ const Footer = () => {
                 <span>ifeanyichristopher63@gmail.com</span>
               </a>
               
-              <div className="flex space-x-4 mt-6">
+              <div id='Contact' className="flex space-x-4 mt-6">
                 <a href="#" className="h-10 w-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-600 transition-colors">
                   <span className="fab fa-twitter text-lg"></span>
                 </a>
                 <a href="#" className="h-10 w-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors">
-                  <span className="fab fa-facebook-f text-lg"></span>
+                  <span className="fab fa-linkedin text-xl"></span>
                 </a>
                 <a href="#" className="h-10 w-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-purple-600 transition-colors">
                   <span className="fab fa-instagram text-lg"></span>
@@ -133,6 +134,7 @@ const Footer = () => {
         <div className="border-t border-gray-800 mt-12 pt-8 text-center text-gray-500">
           <p>© 2025 BYCK. {t('footer.rightsReserved')}</p>
         </div>
+        <ScrollToTopButton />
       </div>
     </footer>
   );

@@ -3,8 +3,11 @@ import { motion } from 'framer-motion';
 import { useAppTranslation } from '../hooks/useTranslation';
 import ChatAreaImg from '../assets/chatArea.png';
 import VideoCall from '../assets/videocall.mp4';
+import { useNavigate } from 'react-router-dom';
 
 const Features = () => {
+  const navigate = useNavigate()
+
   const { t } = useAppTranslation();
 
   // Animation variants
@@ -89,7 +92,7 @@ const Features = () => {
   };
 
   return (
-    <div className='grid items-center'>
+    <div id='Features' className='grid items-center'>
       {/* Features Section */}
       <motion.div 
         className='grid justify-center items-center gap-8 md:gap-15 px-4 sm:px-6 md:px-11 py-16 md:py-24 lg:py-32 bg-gray-200'
@@ -157,102 +160,110 @@ const Features = () => {
       </motion.div>
 
       {/* Chat Area Section */}
-      <motion.div 
-        className='bg-gradient-to-br from-blue-50 to-indigo-100 py-16 md:py-24 lg:py-32 px-4 sm:px-6 md:px-10 lg:px-20 grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-15 justify-items-center items-center max-w-7xl mx-auto'
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, margin: "-100px" }}
-        variants={containerVariants}
-      >
-        <motion.div variants={imageVariants} className="w-full max-w-md lg:max-w-lg">
-          <motion.img 
-            className='shadow-2xl rounded-lg w-full'
-            src={ChatAreaImg} 
-            alt={t('features.chatArea.imageAlt')}
-            whileHover={{ 
-              scale: 1.02,
-              transition: { duration: 0.3 }
-            }}
-          />
-        </motion.div>
-
-        <motion.div 
-          className='flex flex-col justify-center gap-6 md:gap-10 w-full max-w-md lg:max-w-lg text-center lg:text-left'
-          variants={contentVariants}
+      <div className='bg-gradient-to-br from-blue-50 to-indigo-100'>
+          <motion.div 
+          className='py-16 md:py-24 lg:py-32 px-4 sm:px-6 md:px-10 lg:px-20 grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-15 justify-items-center items-center max-w-7xl mx-auto'
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: "-100px" }}
+          variants={containerVariants}
         >
-          <motion.h1 
-            className='font-bold text-2xl sm:text-3xl'
-            variants={itemVariants}
+          <motion.div variants={imageVariants} className="w-full max-w-md lg:max-w-lg">
+            <motion.img 
+              className='shadow-2xl rounded-lg w-full'
+              src={ChatAreaImg} 
+              alt={t('features.chatArea.imageAlt')}
+              whileHover={{ 
+                scale: 1.02,
+                transition: { duration: 0.3 }
+              }}
+            />
+          </motion.div>
+
+          <motion.div 
+            className='flex flex-col justify-center gap-6 md:gap-10 w-full max-w-md lg:max-w-lg text-center lg:text-left'
+            variants={contentVariants}
           >
-            {t('features.chatArea.title')}
-          </motion.h1>
-          <motion.p 
-            className='text-gray-600 text-sm md:text-base'
-            variants={itemVariants}
-          >
-            {t('features.chatArea.description')}
-          </motion.p>
-          <motion.button 
-            className="w-full md:w-auto bg-emerald-500 hover:bg-emerald-400 text-white font-bold rounded-lg transition duration-300 ease-in-out shadow-md py-2 px-4 mx-auto lg:mx-0"
-            variants={buttonVariants}
-            whileHover="hover"
-            whileTap="tap"
-          >
-            {t('features.chatArea.button')}
-          </motion.button>   
+            <motion.h1 
+              className='font-bold text-2xl sm:text-3xl'
+              variants={itemVariants}
+            >
+              {t('features.chatArea.title')}
+            </motion.h1>
+            <motion.p 
+              className='text-gray-600 text-sm md:text-base'
+              variants={itemVariants}
+            >
+              {t('features.chatArea.description')}
+            </motion.p>
+            <motion.button 
+              onClick={() => navigate('/login')}
+              className="w-full md:w-auto bg-emerald-500 hover:bg-emerald-400 text-white font-bold rounded-lg transition duration-300 ease-in-out shadow-md py-2 px-4 mx-auto lg:mx-0"
+              variants={buttonVariants}
+              whileHover="hover"
+              whileTap="tap"
+            >
+              {t('features.chatArea.button')}
+            </motion.button>   
+          </motion.div>
         </motion.div>
-      </motion.div>
+      </div>
+     
 
       {/* Video Call Section */}
-      <motion.div 
-        className='bg-gray-100 py-16 md:py-24 lg:py-32 px-4 sm:px-6 md:px-10 lg:px-20 grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-15 justify-items-center items-center max-w-7xl mx-auto'
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, margin: "-100px" }}
-        variants={containerVariants}
-      >
-        <motion.div 
-          className='grid items-center gap-6 md:gap-10 w-full max-w-md lg:max-w-lg text-center lg:text-left order-2 lg:order-1'
-          variants={contentVariants}
+      <div className='bg-gray-100'>
+          <motion.div 
+          className='py-16 md:py-24 lg:py-32 px-4 sm:px-6 md:px-10 lg:px-20 grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-15 justify-items-center items-center max-w-7xl mx-auto'
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: "-100px" }}
+          variants={containerVariants}
         >
-          <motion.h1 
-            className='text-2xl sm:text-3xl font-bold'
-            variants={itemVariants}
+          <motion.div 
+            className='grid items-center gap-6 md:gap-10 w-full max-w-md lg:max-w-lg text-center lg:text-left order-2 lg:order-1'
+            variants={contentVariants}
           >
-            {t('features.videoCall.title')}
-          </motion.h1>
-          <motion.p 
-            className='text-gray-600 text-sm md:text-base'
-            variants={itemVariants}
-          >
-            {t('features.videoCall.description')}
-          </motion.p>
-          <motion.button 
-            className="w-full md:w-auto bg-emerald-500 hover:bg-emerald-400 text-white font-bold rounded-lg transition duration-300 ease-in-out shadow-md py-2 px-4 mx-auto lg:mx-0"
-            variants={buttonVariants}
-            whileHover="hover"
-            whileTap="tap"
-          >
-            {t('features.videoCall.button')}
-          </motion.button>
-        </motion.div>
+            <motion.h1 
+              className='text-2xl sm:text-3xl font-bold'
+              variants={itemVariants}
+            >
+              {t('features.videoCall.title')}
+            </motion.h1>
+            <motion.p 
+              className='text-gray-600 text-sm md:text-base'
+              variants={itemVariants}
+            >
+              {t('features.videoCall.description')}
+            </motion.p>
+            <motion.button 
+              onClick={() => navigate('/login')}
+              className="w-full md:w-auto bg-emerald-500 hover:bg-emerald-400 text-white font-bold rounded-lg transition duration-300 ease-in-out shadow-md py-2 px-4 mx-auto lg:mx-0"
+              variants={buttonVariants}
+              whileHover="hover"
+              whileTap="tap"
+            >
+              {t('features.videoCall.button')}
+            </motion.button>
+          </motion.div>
 
-        <motion.div variants={imageVariants} className="w-full max-w-md lg:max-w-lg order-1 lg:order-2">
-          <motion.video 
-            src={VideoCall} 
-            type='video/mp4' 
-            autoPlay 
-            loop 
-            muted 
-            playsInline 
-            className='rounded-lg shadow-xl w-full'
-            whileHover={{ 
-              scale: 1.02,
-              transition: { duration: 0.3 }
-            }}
-          />
+          <motion.div variants={imageVariants} className="w-full max-w-md lg:max-w-lg order-1 lg:order-2">
+            <motion.video 
+              src={VideoCall} 
+              type='video/mp4' 
+              autoPlay 
+              loop 
+              muted 
+              playsInline 
+              className='rounded-lg shadow-xl w-full'
+              whileHover={{ 
+                scale: 1.02,
+                transition: { duration: 0.3 }
+              }}
+            />
+          </motion.div>
         </motion.div>
-      </motion.div>
+      </div>
+      
     </div>
   );
 };

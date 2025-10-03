@@ -2,8 +2,11 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import HeroImg from '../assets/heroimg-3.jpg';
 import { useAppTranslation } from '../hooks/useTranslation';
+import { useNavigate } from 'react-router-dom';
 
 const HeroSection = () => {
+  const navigate = useNavigate()
+
   const { t } = useAppTranslation(); // Use the translation hook
 
   // Animation variants (unchanged)
@@ -108,6 +111,7 @@ const HeroSection = () => {
           
           <motion.div variants={itemVariants}>
             <motion.button 
+              onClick={() => navigate('/login')}
               className="w-full lg:w-auto bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-4 px-8 rounded-xl text-lg shadow-lg"
               variants={buttonVariants}
               whileHover="hover"
